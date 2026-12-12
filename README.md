@@ -1,0 +1,1 @@
+# Open-Day-Omodeo-12-12-2026
